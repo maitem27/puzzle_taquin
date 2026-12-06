@@ -1,0 +1,61 @@
+:root {
+  /* Surfaces */
+  --color-bg: #110e26;
+  --color-panel: #1d1940;
+  --color-border: #2e2860;
+  --color-border-strong: #3b3478;
+  --color-shadow-deep: #0a0818;
+
+  /* Texte */
+  --color-text: #f4f1ff;
+  --color-text-muted: #c9c3e8;
+  --color-text-label: #a99fe0;
+  --color-text-on-bright: #110e26;
+
+  /* Bandes de couleur (face / relief) */
+  --band-pink: #ff4fa3;
+  --band-pink-edge: #b3246a;
+  --band-orange: #fb923c;
+  --band-orange-edge: #b45309;
+  --band-yellow: #facc15;
+  --band-yellow-edge: #a16207;
+  --band-lime: #a3e635;
+  --band-lime-edge: #4d7c0f;
+  --band-cyan: #22d3ee;
+  --band-cyan-edge: #0e7490;
+
+  /* Accents */
+  --color-primary: var(--band-cyan);
+  --color-primary-edge: var(--band-cyan-edge);
+  --color-link: #22d3ee;
+  --color-link-hover: #a5f3fc;
+
+  /* Typo */
+  --font-display: "Bungee", system-ui, sans-serif;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
+  --fs-title: clamp(2rem, 6vw, 4rem);
+  --fs-body: 1.125rem;
+  --fs-label: 0.75rem;
+  --fs-stat: 2.125rem;
+  --tracking-label: 0.14em;
+
+  /* Rayons */
+  --radius-pill: 999px;
+  --radius-tile: 14px;
+  --radius-btn: 16px;
+  --radius-card: 18px;
+  --radius-board: 28px;
+
+  /* Espacements */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 56px;
+
+  /* Relief « bouton d'arcade » */
+  --lift: 6px;
+  --dur: 120ms;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Sliding puzzle</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles/tokens.css">
+    <link rel="stylesheet" href="assets/styles/style.css">
+  </head>
+  <body>
+    <main class="layout">
+      <section class="layout-side">
+        <header class="header">
+          <span class="badge">Puzzle · Level up your brain</span>
+
+          <h1 class="title">
+            <span>Sliding</span><span>Puzzle</span>
+          </h1>
+
+          <p class="lead">Move the tiles to their correct position by dragging them on the empty tile.</p>
+        </header>
+
+        <div class="stats">
+          <div class="stat stat-moves">
+            <span class="label">Moves</span>
+            <span class="stat-value">0</span>
+          </div>
+
+          <div class="stat stat-time">
+            <span class="label">Time</span>
+            <span class="stat-value">00:00</span>
+          </div>
+        </div>
+
+        <button id="btn-start" class="btn btn-primary" type="button">
+          <svg class="btn-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+          Start a new game
+        </button>
+      </section>
+
+      <section class="layout-game">
+        <div class="board" data-size="4">
+          <div id="grid-container" class="grid-container board-grid" style="--size:4"></div>
+
+          <div class="win" role="status" hidden>
+            <span class="win-title">Solved!</span>
+            <span class="win-meta">0 moves · 00:00</span>
+            <button class="btn btn-win" type="button">Play again</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Made with 🍿 from 🇧🇪</span>
+    </footer>
+
+    <script src="assets/scripts/script.js"></script>
+  </body>
+</html>
