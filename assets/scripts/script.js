@@ -46,7 +46,7 @@
       return inversions;
     }
     
-    // besoin de 2 infos (combien d'inversion = tuiles dans le désordre) et ou est la tuile vide
+    
     function is_winnable(list){
       const empty_row = Math.floor(list.indexOf(0) / size);
       const empty_row_bottom = size - empty_row;
@@ -69,7 +69,7 @@
     }
     return list;
   }
-  // laisse une tuile bouge QUE si elle est adjacente à la tuile vide
+  // laisse une tuile bouger QUE si elle est adjacente à la tuile vide
   function is_adjacent(a,b){
     const row_a = Math.floor(a / size);
     const col_a = a % size;
